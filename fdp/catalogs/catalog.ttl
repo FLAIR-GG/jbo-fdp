@@ -17,15 +17,15 @@
 
 this:catalog a dcat:Catalog ;
     dcterms:accessRights this:access-open ;
-    dcterms:description "Descriptions of the collections of germplasm available at the JBO" ;
+    dcterms:description "Plant accessions conserved by the JBO germplasm bank, published as linked data for the FLAIR-GG network: a dataset of the accessions with their species and collecting sites, a SPARQL endpoint over it, and lookups of collecting-site coordinates by species and of IUCN Red List categories." ;
     dcterms:identifier "https://flair-gg.github.io/jbo-fdp/fdp/catalogs/catalog.ttl#catalog" ;
     dcterms:issued "2024-08-08T15:48:45.852392+00:00"^^xsd:dateTime ;
     dcterms:language <http://id.loc.gov/vocabulary/iso639-1/en> ;
     dcterms:license <http://rdflicense.appspot.com/rdflicense/cc-by-nc-nd3.0> ;
-    dcterms:modified "2026-11-25T10:04:43.919167+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-26T09:02:37+00:00"^^xsd:dateTime ;
     dcterms:publisher [ a foaf:Agent ;
             foaf:name "Mark D. Wilkinson and Santiago Moreno-Vázquez" ] ;
-    dcterms:title "Germplasm Bank Collections" ;
+    dcterms:title "JBO germplasm collections (Jardín Botánico de Olarizu)" ;
     dcat:contactPoint [ a vcard:Agent ;
             vcard:url <https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_14508e8c_12dbba3c544__7fa6> ] ;
     dcat:dataset this:dataset ;
